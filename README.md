@@ -206,9 +206,7 @@ with `source-train` scaling.
 | NF-CSE-CIC-IDS2018-v2 | `encoder_source_cic2018.pt` | `classifier_source_cic2018.pt` |
 | NF-UNSW-NB15-v2 | `encoder_source_unsw_nb15.pt` | `classifier_source_unsw_nb15.pt` |
 
-The files are original PyTorch state dictionaries renamed for clarity. Their SHA-256 hashes are
-in [`models/SHA256SUMS`](models/SHA256SUMS). The loader uses PyTorch's `weights_only=True` mode.
-The original archive did not include trained domain-classifier checkpoints.
+The SHA-256 hashes of files are in [`models/SHA256SUMS`](models/SHA256SUMS). The loader uses PyTorch's `weights_only=True` mode.
 
 ## Reproducibility limits
 
