@@ -159,8 +159,8 @@ runs. A capped run is a changed experiment, so always report the value and do no
 directly with an uncapped paper result.
 
 Evaluation JSON reports attack-positive and benign-positive precision, recall, and F1 separately,
-along with macro-F1, accuracy, attack ROC-AUC, and an explicitly named confusion matrix. This
-avoids the positive-class ambiguity in the original script.
+along with macro-F1, accuracy, attack ROC-AUC, and an explicitly named confusion matrix. 
+
 
 ## Training a new DANN
 
